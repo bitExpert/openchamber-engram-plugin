@@ -52,7 +52,7 @@
     }
   },
   "dependencies": {
-    "dompurify": "3.4.17",
+    "dompurify": "3.5.1",
     "marked": "^13.0.0"
   }
 }
