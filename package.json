@@ -23,7 +23,7 @@
     "@types/jsdom": "^30.0.0",
     "@types/markdown-it": "^14.2.0",
     "@types/node": "^26.6.6",
-    "jsdom": "^31.0.1",
+    "jsdom": "^31.2.0",
     "typescript": "^7.0.2"
   },
   "openchamber": {
